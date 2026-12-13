@@ -1,0 +1,22 @@
+# KŌBŌ — эталонная конфигурация инференса (reference config)
+# Примечание: API-сервер (kobo.api.server) конфигурируется через переменные окружения
+# (KOBO_CATEGORY, KOBO_IMAGE_SIZE, KOBO_THRESHOLD, KOBO_ARTIFACTS_ROOT) и metadata.json.
+inference:
+  # Источник модели: onnx | anomalib_checkpoint
+  source: onnx
+  # Путь к чекпоинту/ONNX.
+  model_path: artifacts/checkpoints/bottle/patchcore/model.pt
+  onnx_path: artifacts/onnx/bottle/feature_extractor.onnx
+  # Устройство инференса: cpu | mps | cuda (только для PyTorch пути).
+  device: cpu
+  # Порог аномалии (None = загрузить из метаданных обучения).
+  threshold: null
+  # Размер входа модели.
+  image_size: 256
+  # top-k регионов для возврата в API.
+  top_k_regions: 10
+  # Минимальная площадь региона (пиксели) для фильтрации шума.
+  min_region_area: 20
+  # Сохранять ли визуализации на диск.
+  save_visualizations: true
+  visualizations_dir: artifacts/metadata/visualizations

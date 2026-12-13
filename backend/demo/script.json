@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "title": "KOBO Industrial Visual Inspection",
+  "url": "http://localhost:5174/",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "steps": [
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "OK · Normal Bottle good/000.png INSPECT",
+        "css": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(1)",
+        "point": {
+          "x": 391,
+          "y": 323
+        },
+        "describe": "button \"OK · Normal Bottle good/000.png INSPECT\""
+      },
+      "caption": "Inspect normal bottle (OK)",
+      "pauseAfter": 1800,
+      "zoom": false
+    },
+    {
+      "action": "wait",
+      "ms": 1200,
+      "caption": "OK verdict: score 16.96 < threshold 20.50",
+      "pauseAfter": 300,
+      "zoom": false
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "NG · Broken Large broken_large/000.png INSPECT",
+        "css": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(2)",
+        "point": {
+          "x": 391,
+          "y": 377
+        },
+        "describe": "button \"NG · Broken Large broken_large/000.png INSPECT\""
+      },
+      "caption": "Inspect defective bottle (NG · Broken Large)",
+      "pauseAfter": 1800,
+      "zoom": false
+    },
+    {
+      "action": "click",
+      "target": {
+        "css": "div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(1) > div > button:nth-of-type(2)",
+        "point": {
+          "x": 1487,
+          "y": 281
+        },
+        "describe": "button \"HEATMAP\""
+      },
+      "caption": "Switch defect map to Heatmap",
+      "pauseAfter": 1600,
+      "zoom": true
+    },
+    {
+      "action": "click",
+      "target": {
+        "role": "button",
+        "name": "NG · Contamination contamination/000.png INSPECT",
+        "css": "div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > button:nth-of-type(3)",
+        "point": {
+          "x": 391,
+          "y": 431
+        },
+        "describe": "button \"NG · Contamination contamination/000.png INSPECT\""
+      },
+      "caption": "Inspect contamination defect (NG)",
+      "pauseAfter": 1800,
+      "zoom": false
+    }
+  ]
+}

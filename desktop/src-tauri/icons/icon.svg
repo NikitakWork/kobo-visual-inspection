@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>KŌBO — Industrial Visual Inspection</title>
+  <!-- Chassis -->
+  <rect x="4" y="4" width="120" height="120" rx="6" fill="#0d1117" stroke="#283244" stroke-width="4" />
+  <!-- Subtle technical grid -->
+  <path d="M36 8 V120 M64 8 V120 M92 8 V120 M8 36 H120 M8 64 H120 M8 92 H120" stroke="#1b222d" stroke-width="1.5" />
+
+  <!-- Corner optical registration brackets -->
+  <path d="M18 34 V18 H34" fill="none" stroke="#ff6b00" stroke-width="5" stroke-linecap="square" />
+  <path d="M94 18 H110 V34" fill="none" stroke="#ff6b00" stroke-width="5" stroke-linecap="square" />
+  <path d="M18 94 V110 H34" fill="none" stroke="#ff6b00" stroke-width="5" stroke-linecap="square" />
+  <path d="M94 110 H110 V94" fill="none" stroke="#ff6b00" stroke-width="5" stroke-linecap="square" />
+
+  <!-- Inspected part (stylized industrial bottle / cylinder) -->
+  <path d="M54 28 H74 V38 L84 50 V96 H44 V50 L54 38 Z" fill="#1b222d" stroke="#8b9bb4" stroke-width="3" stroke-linejoin="miter" />
+
+  <!-- Laser scan line -->
+  <line x1="22" y1="64" x2="106" y2="64" stroke="#ff6b00" stroke-width="2.5" stroke-opacity="0.85" />
+
+  <!-- Anomaly detection target reticle -->
+  <circle cx="72" cy="64" r="11" fill="#ef4444" fill-opacity="0.22" stroke="#ef4444" stroke-width="3" />
+  <circle cx="72" cy="64" r="3.5" fill="#ff6b00" />
+</svg>

@@ -1,0 +1,44 @@
+# Dependencies & build outputs
+node_modules/
+target/
+dist/
+build/
+wheels/
+*.egg-info/
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+*.env
+*.env.*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Datasets, reports, and heavy model weights (published in GitHub Releases)
+backend/data/raw/
+backend/artifacts/
+backend/reports/
+backend/results/
+*.pt
+*.pth
+*.onnx
+*.onnx.data
+*.npy
+*.ckpt
+*.gguf
+*.bin
+*.safetensors
+*.mp4

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>KOBO small icon</title>
+  <desc>KOBO 産業用目視検査 小型アイコン — KOBO small icon</desc>
+  <rect x="4" y="4" width="24" height="24" rx="1" fill="#ffffff" stroke="#00d4ff" stroke-width="1.5" />
+  <circle cx="16" cy="16" r="5" fill="#00d4ff" />
+  <line x1="16" y1="10" x2="16" y2="22" stroke="#00d4ff" stroke-width="1.5" />
+  <line x1="10" y1="16" x2="22" y2="16" stroke="#00d4ff" stroke-width="1.5" />
+</svg>

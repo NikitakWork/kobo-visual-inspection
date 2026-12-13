@@ -1,0 +1,30 @@
+# KŌBŌ — конфигурация модели anomaly detection
+model:
+  # Архитектура: patchcore | padim
+  name: patchcore
+  # Бэкбон для извлечения признаков (torchvision / timm).
+  backbone: resnet50
+  # Слои бэкбона, из которых берутся признаки (PatchCore).
+  layers: ["layer2", "layer3"]
+  # Размер эмбеддинга на патч после проекции (PatchCore).
+  pre_projection: 256
+  # coreset субсемплинг (доля патчей в памяти банка).
+  coreset_sampling_ratio: 0.1
+  # Число ближайших соседей для скорования.
+  nn_method: faiss      # faiss | sklearn
+  nn_k: 3
+  # Аномальный порог (None = калибруется на валидации).
+  threshold: null
+  # Устройство: cpu | mps | cuda
+  device: cpu
+
+train:
+  # Обучение только на нормальных образцах (unsupervised).
+  epochs: 1          # PatchCore не итеративно обучается ( fitone pass )
+  batch_size: 4
+  num_workers: 0
+  seed: 42
+  # Путь сохранения артефактов обучения.
+  checkpoint_dir: artifacts/checkpoints
+  export_dir: artifacts/onnx
+  metadata_dir: artifacts/metadata
